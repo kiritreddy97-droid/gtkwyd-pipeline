@@ -1,89 +1,23 @@
 {
- "season": 3,
+ "season": 4,
  "characters": [
   {
-   "name": "Ramu",
+   "name": "రమణయ్య",
    "gender": "male",
-   "look": "A cheerful 10-year-old South Indian village boy with dark curly hair, bright expressive brown eyes, wearing a simple yellow cotton shirt and blue shorts."
+   "look": "A 58-year-old Indian village carpenter with salt-and-pepper mustache, kind tired brown eyes, wearing a simple faded khadi beige kurta and a cotton gamcha draped around his neck."
   },
   {
-   "name": "Bamma",
-   "gender": "female",
-   "look": "A warm 65-year-old South Indian grandmother with gray hair tied in a neat bun, wearing a traditional maroon cotton saree with a golden border and round spectacles."
+   "name": "చింటూ",
+   "gender": "male",
+   "look": "A 10-year-old energetic Indian boy with unruly black hair, wide curious dark eyes, wearing a bright yellow round-neck t-shirt and slightly dusty shorts."
   }
  ],
  "episodes": [
   {
    "n": 1,
-   "title": "మాయా మట్టి పాత్ర",
-   "title_en": "The Secret Clay Pot",
-   "summary": "Young Ramu finds an old mysterious clay pot hidden in his grandmother's house and decides to open it despite her warnings. As he lifts the lid, a mysterious golden light pours out, leaving his grandmother in complete shock."
-  },
-  {
-   "n": 2,
-   "title": "బంగారు రహస్యం",
-   "title_en": "The Golden Secret",
-   "summary": "Ramu discovers a magical glowing seed inside the clay pot despite Bamma's warnings. He excitedly drops the magic seed into the garden soil, causing the ground to shake and a mysterious vine to instantly sprout."
-  },
-  {
-   "n": 3,
-   "title": "అద్భుతమైన మొక్క",
-   "title_en": "The Wonderful Plant",
-   "summary": "Ramu and Bamma watch in awe as the magical vine rapidly grows golden flowers and a mysterious glowing blue fruit. Just as Ramu reaches out to touch the magic fruit, Bamma shouts a shocking warning that touching it will make their entire village vanish."
-  },
-  {
-   "n": 4,
-   "title": "నీలి పండు రహస్యం",
-   "title_en": "The Mystery of the Blue Fruit",
-   "summary": "Bamma reveals that the magical fruit must only be picked during a grave danger to the village, or it turns into ash. However, sparkling drops drip from the fruit onto the soil, cracking open the ground to reveal a glowing metallic box rising from beneath."
-  },
-  {
-   "n": 5,
    "title": "రహస్య పెట్టె",
    "title_en": "The Secret Box",
-   "summary": "Ramu and Bamma discover a glowing metallic box rising from the soil beneath the magic plant. As Bamma explains that the key to open it lies within the blue fruit, the fruit suddenly detaches and begins to fall."
-  },
-  {
-   "n": 6,
-   "title": "పడిపోయిన పండు",
-   "title_en": "The Falling Fruit",
-   "summary": "Ramu cleverly catches the falling magical blue fruit using his shirt, preventing it from touching human skin or hitting the ground. As he touches the fruit's key symbol to the metallic box, thick sparkling green smoke begins to pour out."
-  },
-  {
-   "n": 7,
-   "title": "రహస్య పెట్టె",
-   "title_en": "The Secret Box",
-   "summary": "Ramu and Bamma open the mysterious metallic box, revealing an ancient glowing map of their village. Just as they spot a secret door on the map, the ground suddenly splits open with a loud rumble."
-  },
-  {
-   "n": 8,
-   "title": "రహస్య మెట్లు",
-   "title_en": "The Secret Stairs",
-   "summary": "Ramu and Bamma use the glowing map to find hidden stone stairs beneath the splitting ground. As they prepare to descend into the mysterious underground passage, a strange shadow suddenly appears from the darkness."
-  },
-  {
-   "n": 9,
-   "title": "చీకటిలో నీడ",
-   "title_en": "The Shadow in the Dark",
-   "summary": "Ramu and Bamma confront the mysterious shadow coming from the underground stairs, discovering it was just the reflection of a small ancient copper statue holding a golden key. However, the moment Ramu picks up the golden key, the entrance door behind them seals shut, trapping them inside."
-  },
-  {
-   "n": 10,
-   "title": "మూసివున్న తలుపులు",
-   "title_en": "The Sealed Door",
-   "summary": "Trapped underground when the door seals, Ramu uses the golden key to unlock a hidden mechanism in the stone wall. Upon turning the key, ancient golden coins along with a sudden flood of water come rushing out towards Ramu and Bamma."
-  },
-  {
-   "n": 11,
-   "title": "నీటి రహస్యం",
-   "title_en": "The Water Secret",
-   "summary": "Ramu and Bamma figure out that the rushing water is leading them towards a hidden mechanism in the wall. As Bamma decodes the golden coins floating on the water, the stone wall suddenly slides open to reveal a bright mysterious space."
-  },
-  {
-   "n": 12,
-   "title": "అద్భుత రహస్యం",
-   "title_en": "The Wonderful Secret",
-   "summary": "Ramu and Bamma discover an ancient room filled with village memories and heritage treasures behind the secret wall. They happily decide to share this wonderful discovery with the whole village, successfully and warmly ending their grand adventure together."
+   "summary": "Carpenter Ramanayya finds his family's antique locked wooden box and shows it to his curious grandson Chintu. While looking for the key, they suddenly hear something moving and scratching inside the locked box as its latch begins to shake."
   }
  ]
 }
