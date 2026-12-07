@@ -235,6 +235,13 @@ def run(slot: str, fmt: str, source: str, dry_run: bool) -> int:
     entry["video_id"] = vid
     entry["visibility"] = visibility
 
+    # Bilibili cross-post: same video, same metadata. Never raises, so a
+    # Bilibili problem can't undo the YouTube upload above.
+    from pipeline import bilibili
+    entry.update(bilibili.cross_post(
+        video, title=meta["title"], description=meta["description"], tags=meta["tags"],
+        youtube_id=vid, cfg=cfg, thumbnail=thumb if thumb.exists() else None))
+
     # Instagram cross-post: full videos only (Shorts stay YouTube-only - see
     # AUTOMATION.md). Staged now while the rendered mp4 is still on disk;
     # actually posted ~1h later by the separate instagram.yml workflow, so a

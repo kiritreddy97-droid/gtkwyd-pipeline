@@ -154,3 +154,13 @@ youtube_handle = ""
 # Posted as a comment on every Instagram Reel once it publishes (in addition
 # to "link in bio" in the caption). Leave blank to skip commenting.
 youtube_url = "https://www.youtube.com/@GETTOKNOWWHATYOUDONT"
+
+[bilibili]
+# Every video uploaded to YouTube is also posted to Bilibili (via the biliup CLI).
+# A logged no-op until bilibili_cookies.json exists - see BILIBILI_SETUP.md.
+enabled = true
+# Bilibili partition id: 201 = science & popularisation, 228 = humanities/history,
+# 208 = campus/study. Full list: https://github.com/biliup/biliup (tid table).
+tid = 201
+# true = declare as your own original work; false = declare as a repost (links back to YouTube).
+original = true

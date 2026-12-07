@@ -177,6 +177,19 @@ jobs:
           print('YouTube credential files validated OK')
           "
 
+      - name: Set up Bilibili cross-posting
+        env:
+          BILI_COOKIES: ${{ secrets.BILI_COOKIES }}
+        run: |
+          if [ -n "$BILI_COOKIES" ]; then
+            pip install -q biliup
+            printf '%s' "$BILI_COOKIES" > bilibili_cookies.json
+            python3 -c "import json; json.load(open('bilibili_cookies.json', encoding='utf-8-sig'))" \
+              && echo "Bilibili cookies validated OK"
+          else
+            echo "BILI_COOKIES not set - Bilibili cross-post disabled"
+          fi
+
       - name: Run
         env:
           # Only needed for the Instagram glimpse-clip step (auto.py ->

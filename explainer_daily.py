@@ -93,6 +93,10 @@ def run(lang: str, dry_run: bool, topic: str = "", look: str = "stylized") -> in
     entry.update(status="uploaded", video_id=vid, visibility=visibility)
     log(f"[explainer-{lang}] UPLOADED {meta['title']}  https://youtu.be/{vid}  ({visibility})")
 
+    from pipeline import bilibili  # never raises - can't undo the YouTube upload
+    entry.update(bilibili.cross_post(video, title=meta["title"], description=meta["description"],
+                                     tags=meta["tags"], youtube_id=vid, cfg=cfg))
+
     if lang == "en":  # Instagram: the English explainers also go out as a Reel + Story
         try:
             from pipeline import instagram

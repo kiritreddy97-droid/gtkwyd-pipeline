@@ -165,6 +165,11 @@ def _finish(script_path: Path, fmt: str, tcfg: dict, dry_run: bool, entry: dict)
         return 1
 
     entry.update(status="uploaded", video_id=vid, visibility=visibility)
+    from pipeline import bilibili
+    entry.update(bilibili.cross_post(
+        video, title=meta["title"], description=meta["description"], tags=meta["tags"],
+        youtube_id=vid, cfg=load_config(),
+        thumbnail=thumb if (thumb.exists() and not short) else None))
     _record(entry)
     try:
         script_path.replace(PUBLISHED / f"{fmt}-{script_path.name}")
@@ -365,6 +370,9 @@ def run_drama(dry_run: bool) -> int:
     series.pop("premise", None)
     SERIES.write_text(json.dumps(series, ensure_ascii=False, indent=1), encoding="utf-8")
     entry.update(status="uploaded", video_id=vid, visibility=visibility)
+    from pipeline import bilibili
+    entry.update(bilibili.cross_post(video, title=title, description=desc, tags=tags,
+                                     youtube_id=vid, cfg=cfg))
     _record(entry)
     log(f"[te-drama] UPLOADED season {series['season']} episode {n}  https://youtu.be/{vid}  "
         f"({visibility}, {secs}s)")

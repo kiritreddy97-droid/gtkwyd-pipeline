@@ -13,6 +13,7 @@ client_secret*.json*
 *.apps.googleusercontent.com.json
 youtube_token.json
 youtube_token*.json
+bilibili_cookies.json
 
 # your personal, full local music library (large; CI uses assets/cloud-music/
 # instead - a small curated set that IS committed)
