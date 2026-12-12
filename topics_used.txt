@@ -432,3 +432,4 @@ how the human eye compares to a camera
 the availability heuristic and vivid news stories
 why leaves change colour in autumn
 the cheerleader effect in group photographs
+the semantic satiation effect when repeating a word
