@@ -446,3 +446,4 @@ the sound of silence and anechoic chambers
 the mpemba effect and hot water freezing
 the history of soap and hygiene
 the leidenfrost effect and hovering water droplets
+the coanda effect and how fluid sticks to curves
