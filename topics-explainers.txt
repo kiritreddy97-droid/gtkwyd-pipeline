@@ -98,3 +98,36 @@ a pencil sharpener
 a safety pin
 a metal snap fastener
 a mechanical watch gear
+
+# auto-added by Gemini
+a matchstick
+a light bulb
+a standard brick
+an aluminum can
+a skateboard wheel
+a guitar string
+a piano key mechanism
+a padlock
+a tape measure
+a pair of scissors
+a latex balloon
+a marble
+a candle wick
+a teabag
+a chocolate bar
+a gummy bear
+a loaf of sliced bread
+a piece of chewing gum
+a leather shoe
+a denim jean rivet
+a umbrella frame
+a ceramic mug
+a light-emitting diode
+a solar panel cell
+a digital wristwatch screen
+a optical computer mouse
+a microwave magnetron
+a refrigerator cooling coil
+a vacuum cleaner cyclone
+a toilet flush valve
+a smoke detector
