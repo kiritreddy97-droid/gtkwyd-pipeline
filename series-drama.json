@@ -1,89 +1,23 @@
 {
- "season": 4,
+ "season": 5,
  "characters": [
   {
-   "name": "రమణయ్య",
+   "name": "చిన్నబాబు",
    "gender": "male",
-   "look": "A 58-year-old Indian village carpenter with salt-and-pepper mustache, kind tired brown eyes, wearing a simple faded khadi beige kurta and a cotton gamcha draped around his neck."
+   "look": "A 10-year-old Indian boy with messy black hair, bright expressive eyes, wearing a bright yellow t-shirt and blue shorts."
   },
   {
-   "name": "చింటూ",
-   "gender": "male",
-   "look": "A 10-year-old energetic Indian boy with unruly black hair, wide curious dark eyes, wearing a bright yellow round-neck t-shirt and slightly dusty shorts."
+   "name": "అమ్మమ్మ",
+   "gender": "female",
+   "look": "A kind 60-year-old Indian grandmother with grey hair tied in a bun, wearing a traditional green cotton saree and silver bangles."
   }
  ],
  "episodes": [
   {
    "n": 1,
-   "title": "రహస్య పెట్టె",
-   "title_en": "The Secret Box",
-   "summary": "Carpenter Ramanayya finds his family's antique locked wooden box and shows it to his curious grandson Chintu. While looking for the key, they suddenly hear something moving and scratching inside the locked box as its latch begins to shake."
-  },
-  {
-   "n": 2,
-   "title": "పెట్టెలో వింత శబ్దం",
-   "title_en": "Mystery Inside the Box",
-   "summary": "Ramanayya and Chintu cautiously examine the rattling wooden box as a mysterious golden glow begins to shine from its keyhole. Ramanayya gathers courage and unlocks the latch, only for the lid to slowly rise on its own."
-  },
-  {
-   "n": 3,
-   "title": "పెట్టెలోని రహస్యం",
-   "title_en": "The Secret Inside the Box",
-   "summary": "Ramanayya and Chintu open the mysterious wooden box to find ancient coins and a hidden treasure map of their old backyard well. Upon closer inspection, Chintu spots a mysterious red inscription written at the bottom of the map."
-  },
-  {
-   "n": 4,
-   "title": "ఎర్రటి అక్షరాల రహస్యం",
-   "title_en": "The Secret of the Red Inscription",
-   "summary": "Ramanayya reads the red inscription on the map which reveals that the real treasure is hidden behind a black stone inside the backyard well. As Ramanayya and Chintu arrive at the ancient well with a flashlight, a strange sound echoes from deep inside."
-  },
-  {
-   "n": 5,
-   "title": "బావిలోని రహస్యం",
-   "title_en": "The Secret Inside the Well",
-   "summary": "Ramanayya and Chintu look inside the backyard well and successfully locate the mysterious black stone mentioned in the map. After removing the stone, Ramanayya pulls out a small hidden metal box, only to discover it is sealed with a complex puzzle lock instead of a normal keyhole."
-  },
-  {
-   "n": 6,
-   "title": "వింతైన తాళం రహస్యం",
-   "title_en": "Mystery of the Strange Lock",
-   "summary": "Ramanayya and Chintu decode the puzzle lock on the mysterious metal box using the numbers written on the map. As the box clicks open, instead of gold, they are shocked to find a strange, glowing red stone pulsating inside."
-  },
-  {
-   "n": 7,
-   "title": "రహస్య రాయి",
-   "title_en": "The Secret Stone",
-   "summary": "Ramanayya and Chintu discover that the red stone is not just an object but a projector of an ancient map. As the projected image begins to expand and move towards them, they realize they have triggered something far bigger than they imagined."
-  },
-  {
-   "n": 8,
-   "title": "అద్భుత చిత్రం",
-   "title_en": "The Amazing Projection",
-   "summary": "Ramanayya and Chintu watch in amazement as the glowing red stone projects an ancient image of their village school and backyard tree on the wall. Just as they prepare to investigate further, a brand new mysterious symbol flashes brightly on the projection, hinting at another hidden secret."
-  },
-  {
-   "n": 9,
-   "title": "కొత్త చిహ్నం రహస్యం",
-   "title_en": "The Mystery of the New Symbol",
-   "summary": "Ramanayya and Chintu realize the new glowing symbol points towards the ancient banyan tree near the village school. As they sneak out with a flashlight to investigate, they spot a mysterious moving shadow near the tree roots."
-  },
-  {
-   "n": 10,
-   "title": "మర్రిచెట్టు రహస్యం",
-   "title_en": "The Secret of the Banyan Tree",
-   "summary": "Ramanayya and Chintu investigate the mysterious shadow near the banyan tree and discover a fox cub wearing a glowing collar with an ancient symbol. As the collar pulses, the ground beneath the tree splits open, revealing a hidden stone staircase."
-  },
-  {
-   "n": 11,
-   "title": "రహస్య మెట్లు",
-   "title_en": "The Hidden Staircase",
-   "summary": "Ramanayya and Chintu descend the secret stone staircase hidden beneath the banyan tree and discover ancient wall carvings. At the end of the underground passage, they find a giant stone door requiring three mysterious gems to open."
-  },
-  {
-   "n": 12,
-   "title": "ముగింపు ముత్యం",
-   "title_en": "The Final Treasure",
-   "summary": "Ramanayya and Chintu place the glowing red stone into the ancient door, revealing an underground vault filled with legendary wooden crafts and tools from their ancestors. Realizing that art and heritage are the true treasures, they happily resolve to share this legacy with their entire village."
+   "title": "అయ్యో! మామిడి పండు రహస్యం",
+   "title_en": "Oops! The Mango Secret",
+   "summary": "Chinnababu and Ammamma find a giant mango and decide to keep it a secret from Tatayya by hiding it in a toy box. The episode ends on a cliffhanger as a shadow appears at the doorway, threatening to reveal their hiding spot."
   }
  ]
 }
