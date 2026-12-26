@@ -10,6 +10,11 @@
    "name": "అమ్మమ్మ",
    "gender": "female",
    "look": "A kind 60-year-old Indian grandmother with grey hair tied in a bun, wearing a traditional green cotton saree and silver bangles."
+  },
+  {
+   "name": "తాతయ్య",
+   "gender": "male",
+   "look": "A 65-year-old Indian grandfather with a thick white mustache, wearing a simple white kurta and dhoti with round reading glasses."
   }
  ],
  "episodes": [
@@ -18,6 +23,12 @@
    "title": "అయ్యో! మామిడి పండు రహస్యం",
    "title_en": "Oops! The Mango Secret",
    "summary": "Chinnababu and Ammamma find a giant mango and decide to keep it a secret from Tatayya by hiding it in a toy box. The episode ends on a cliffhanger as a shadow appears at the doorway, threatening to reveal their hiding spot."
+  },
+  {
+   "n": 2,
+   "title": "మామిడిపండు దాగుడుమూతలు",
+   "title_en": "The Mango Hide-and-Seek",
+   "summary": "Tatayya enters the room suspecting a sweet mango aroma coming from the covered toy box despite Chinnababu and Ammamma's attempts to distract him. Just as Tatayya reaches to lift the cloth, a strange noise comes from inside the box."
   }
  ]
 }
