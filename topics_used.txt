@@ -544,3 +544,5 @@ why airplane windows are always rounded at the corners
 the von restorff effect and highlighting distinctive items
 why the Leaning Tower of Pisa leans
 how sound travels differently underwater
+a padlock
+a tape measure
