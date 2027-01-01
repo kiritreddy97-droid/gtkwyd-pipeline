@@ -562,3 +562,5 @@ why we have fingerprints
 why copper roofs turn bright green over time
 the false consensus effect and assuming others agree
 the largest deserts that are actually cold
+a candle wick
+a teabag
